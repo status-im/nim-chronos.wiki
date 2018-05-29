@@ -29,6 +29,6 @@ proc `$`*(address: TransportAddress): string =
   var taddr4 = strAddress("127.0.0.1:80") # IPv4 address
   var taddr6 = strAddress("[::1]:80")     # Note, that IPv6 address
                                           # must be covered with `[]`
-  echo $taddr4 # Produces "127.0.0.1:80" output
-  echo $taddr6 # Produces "[::1]:80" output
+  echo $taddr4                            # Echo "127.0.0.1:80"
+  echo $taddr6                            # Echo "[::1]:80"
 ```
