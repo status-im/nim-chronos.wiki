@@ -18,6 +18,6 @@ proc join*(transp: DatagramTransport) {.async.} =
 ```
 
 ```nim
-  proc close*(transp: DatagramTransport) =
-    ## Closes and frees resources of transport ``transp``.
+proc close*(transp: DatagramTransport) =
+  ## Closes and frees resources of transport ``transp``.
 ```
