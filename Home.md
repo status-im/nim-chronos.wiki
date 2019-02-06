@@ -1,1 +1,1 @@
-Welcome to the nim-asyncdispatch2 wiki!
+Welcome to the Chronos wiki!
