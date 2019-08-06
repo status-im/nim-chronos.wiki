@@ -35,7 +35,7 @@ At the time of the fork, the following differences where considered significant 
 
 2. The order of Future[T] completion callbacks:
 
-    Current version of asyncdispatch processes Future[T] completion callbacks in reverse order, but asyncdispatch2 schedules callbacks in forward order: https://github.com/nim-lang/Nim/issues/7197
+    Current version of asyncdispatch processes Future[T] completion callbacks in reverse order, but Chronos schedules callbacks in forward order: https://github.com/nim-lang/Nim/issues/7197
 
 3. Changed the behavior of OS descriptor event callbacks:
 
